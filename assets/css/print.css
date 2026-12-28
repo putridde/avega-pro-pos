@@ -1,0 +1,59 @@
+/* Print / PDF Stylesheet for Nota Digital & Surat Serah Terima Avega Pro */
+@media print {
+  @page {
+    size: A5 portrait;
+    margin: 10mm;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    font-size: 11px !important;
+    color: #000000 !important;
+  }
+
+  .sidebar,
+  .sidebar-backdrop,
+  .topbar,
+  .receipt-toolbar,
+  .no-print,
+  .toast-container,
+  .alert {
+    display: none !important;
+  }
+
+  .main-area {
+    margin-left: 0 !important;
+  }
+
+  .content {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .receipt-paper {
+    max-width: 100% !important;
+    border: 1px solid #333333 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .receipt-header {
+    background: #1B365D !important;
+    color: #FFFFFF !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    padding: 14px 18px !important;
+  }
+
+  .receipt-body {
+    padding: 14px 18px !important;
+  }
+
+  .receipt-totals,
+  .receipt-warranty,
+  .receipt-table th {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
+

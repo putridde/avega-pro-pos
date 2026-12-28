@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local SQLite runtime database (dibuat otomatis oleh seed_sqlite.php)
+database/*.sqlite
+database/*.sqlite-journal
+database/*.sqlite-shm
+database/*.sqlite-wal
+database/*.bak
+
+# macOS & OS files
+.DS_Store
+Thumbs.db
+._*
+
+# Logs & temp
+*.log
+*.tmp
+.cache/
+
+# Dependencies & build (jika ditambahkan nanti)
+vendor/
+node_modules/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
